@@ -1,0 +1,1 @@
+{"account_sid":"AC88463b64bd6c09ec64af4440fa6b5f5a", "auth_token":"24408793814902804a7aa8f170410af6", "Twilio Phone Number":"+14849788884", "ngrok_url":"http://142.93.207.95:5000", "bot_token":"5981681011:AAHdnHddMxGLZRkZ48dRzrzLxSVpFuAKe4g"}
